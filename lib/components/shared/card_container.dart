@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:landlord_portal/components/shared/card_button.dart';
 import 'package:landlord_portal/config/colors.dart';
@@ -16,7 +15,7 @@ class CardContainer extends StatelessWidget {
     this.trailing = false,
     this.hasBtn = false,
     this.trailingWidgetText = 'AED',
-    this.trailingWidgetBackground = kSecondaryColor,
+    this.trailingWidgetBackground = kPrimaryColor,
     this.buttonText = 'See All',
     this.onPressed,
     this.isLoading = false,
