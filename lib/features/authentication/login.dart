@@ -24,7 +24,7 @@ class Login extends StatelessWidget {
         child: SafeArea(
           child: Padding(
             padding: EdgeInsets.all(24.0.r),
-            child: Consumer<AuthPovider>(
+            child: Consumer<AuthProvider>(
               builder: (_, value, __) => Form(
                 key: formKey,
                 child: Column(
@@ -37,7 +37,9 @@ class Login extends StatelessWidget {
                           const Center(
                             child: Image(
                               image: AssetImage(
-                                  'assets/images/keyone_logo_green.png'),
+                                  'assets/images/icon-dark.png'),
+                                  width: 100,
+                                  height: 100,
                             ),
                           ),
                           87.verticalSpace,

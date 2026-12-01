@@ -22,7 +22,7 @@ class StatementSreen extends StatefulWidget {
 
 class _StatementSreenState extends State<StatementSreen> {
   Future<String> getuserId() async {
-    String userId = context.read<AuthPovider>().userId;
+    String userId = context.read<AuthProvider>().userId;
 
     if (userId == "") {
       SharedPreferences prefs = await SharedPreferences.getInstance();
@@ -63,7 +63,7 @@ class _StatementSreenState extends State<StatementSreen> {
                   hasBtn: false,
                   buttonText: "See All Transaction",
                   child: SizedBox(
-                    height: 300.0.r,
+                    height: 400.0.r,
                     child: ListView.builder(
                       itemCount: value.statements.length,
                       itemBuilder: (context, index) {
